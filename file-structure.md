@@ -7,8 +7,6 @@ When creating a new workspace with the `tng-workspace` command, a file structure
 ```
 +- .tng-project
 |  +- catalogues
-   |  +- ns_catalogue
-   |  +- vnf_catalogue
 |  +- configuration
 |  +- platforms
 |  +- projects
