@@ -5,11 +5,11 @@ The project.yml is automatically generated when creating a new project with the 
 ```yaml
 descriptor_extension: yml
 files:
-- path: p1\sources\vnfd\vnfd-sample.yml
+- path: sources\vnfd\vnfd-sample.yml
   tags:
   - eu.5gtango
   type: application/vnd.5gtango.vnfd
-- path: p1\sources\nsd\nsd-sample.yml
+- path: sources\nsd\nsd-sample.yml
   tags:
   - eu.5gtango
   type: application/vnd.5gtango.nsd
@@ -22,7 +22,7 @@ package:
 version: '0.5'
 ```
 
-The file list contains the file path, the MIME type, and tags for each file. Tags are optional and specify the target platform (or platforms) belonging to each file. Hence, tng-project can be used to create and organize projects for 5GTANGO but also for other platforms like OSM. When creating a package, tng-package uses the tags for creating different layers corresponding to the different target platforms. For details about layering, see the [package specification](https://github.com/sonata-nfv/tng-schema/wiki/PkgSpec_LATEST#layering-aka-tagging).
+The file list contains the file path (relative to the project root), the MIME type, and tags for each file. Tags are optional and specify the target platform (or platforms) belonging to each file. Hence, tng-project can be used to create and organize projects for 5GTANGO but also for other platforms like OSM. When creating a package, tng-package uses the tags for creating different layers corresponding to the different target platforms. For details about layering, see the [package specification](https://github.com/sonata-nfv/tng-schema/wiki/PkgSpec_LATEST#layering-aka-tagging).
 
 The basic structure of fields in the `project.yml` is the following:
 
