@@ -59,5 +59,4 @@ descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/mast
 
 ## Automation
 
-We (Stefan/Manuel from UPB) are planning to have an automated translation feature as part of the `tng-sdk-project` tool. We will work on this in the next weeks.
-
+We (Stefan/Manuel from UPB) are planning to have an automated translation feature as part of the `tng-sdk-project` tool. We will work on this in the next weeks. See: https://github.com/sonata-nfv/tng-sdk-project/issues/24
