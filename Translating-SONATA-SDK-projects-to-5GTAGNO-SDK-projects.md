@@ -38,6 +38,8 @@ package:
 version: '0.5'
 ```
 
+In old SONATA projects, there had to be a specific folder structure and all artifacts had to be at specific folders. In new 5GTANGO projects, there is no mandatory folder structure and files can be located anywhere, but they have to be listed in the `files` section of the `project.yml`.
+
 ## Descriptor Files
 
 The old SONATA descriptors (NSDs and VNFDs) contained `descriptor_version` fields. Those need to be replaces by a new `descriptor_schema` field pointing to the schema file that defines the structure of the given descriptor.
