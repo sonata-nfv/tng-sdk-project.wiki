@@ -1,0 +1,63 @@
+This is just a first quick shot to document the changes needed to translate an (old) SONATA SDK service project into a new 5GTANGO SDK project.
+
+## Project File
+
+Old SONATA project.yml files are missing a `files` section which contains a list of files which are involved in the project, e.g., the descriptors. So you have to add something like this:
+
+```yaml
+files:
+ - path: sources/nsd/tango-tng-vrouter.yml
+   tags:
+   - eu.5gtango
+   type: application/vnd.5gtango.nsd
+ - path: sources/vnf/vrouter/vrouter-vnfd.yml
+   tags:
+   - eu.5gtango
+   type: application/vnd.5gtango.vnfd
+```
+
+to the old project.yml. Which will finally look like:
+
+```yaml
+descriptor_extension: yml
+files:
+- path: sources/nsd/tango-tng-vrouter.yml
+  tags:
+  - eu.5gtango
+  type: application/vnd.5gtango.nsd
+- path: sources/vnf/vrouter/vrouter-vnfd.yml
+  tags:
+  - eu.5gtango
+  type: application/vnd.5gtango.vnfd
+package:
+  description: Project for the development of vrouter + fsm service
+  maintainer: Miguel Mesquita, Alticelabs
+  name: tango-vrouter-fsm
+  vendor: eu.sonata-nfv
+  version: '0.1'
+version: '0.5'
+```
+
+## Descriptor Files
+
+The old SONATA descriptors (NSDs and VNFDs) contained `descriptor_version` fields. Those need to be replaces by a new `descriptor_schema` field pointing to the schema file that defines the structure of the given descriptor.
+
+Remove:
+```yaml
+descriptor_version: "1.0"
+```
+
+Insert:
+```yaml
+
+# NSDs
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/service-descriptor/nsd-schema.yml"
+
+# VNFDs
+descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/function-descriptor/vnfd-schema.yml"
+```
+
+## Automation
+
+We (Stefan/Manuel from UPB) are planning to have an automated translation feature as part of the `tng-sdk-project` tool. We will work on this in the next weeks.
+
