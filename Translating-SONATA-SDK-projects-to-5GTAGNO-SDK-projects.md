@@ -1,6 +1,8 @@
 This is just a first quick shot to document the changes needed to translate an (old) SONATA SDK service project into a new 5GTANGO SDK project.
 
-## Project File
+## Project manifest (`project.yml`)
+
+### Project files
 
 Old SONATA project.yml files are missing a `files` section which contains a list of files which are involved in the project, e.g., the descriptors. So you have to add something like this:
 
@@ -37,6 +39,13 @@ package:
   version: '0.1'
 version: '0.5'
 ```
+
+### Version number
+
+The version number of the `project.yml` must be (at least) 0.5. Older versions are no longer supported and will lead to an error message. So make sure to also update the version number to 0.5. This only refers to the `project.yml` version number at the bottom, not version number of the `package` block (0.1 in the example above).
+
+
+### Folder structure 
 
 In old SONATA projects, there had to be a specific folder structure and all artifacts had to be at specific folders. In new 5GTANGO projects, there is no mandatory folder structure and files can be located anywhere, but they have to be listed in the `files` section of the `project.yml`.
 
