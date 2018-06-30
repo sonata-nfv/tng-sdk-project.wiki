@@ -27,7 +27,7 @@ Every project has a typical file structure, which is generated automatically whe
 |  +- sources
    |  +- nsd
    |  +- vnfd
-   |  +- project.yml
+|  +- project.yml
 ```
 
 Users are suggested to add their project files in the corresponding directories for an easy structure. For example, all descriptors should be located in corresponding subfolders of the `sources` directory. However, this structure is not mandatory and files can be added to the project from anywhere within the project folder using the `tng-project --add` command.
