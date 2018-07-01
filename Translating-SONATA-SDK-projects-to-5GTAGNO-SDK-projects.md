@@ -1,4 +1,4 @@
-There are a number of small but important differences between old SONATA (v3.1) and new 5GTANGO (v4.0) projects. Old SONATA projects are not compatible with the new workflow and cannot be packaged correctly. Hence, they need to be adjusted as described here. The `tng-project` tool can do this translation [automatically](#Automation).
+There are a number of small but important differences between old SONATA (v3.1) and new 5GTANGO (v4.0) projects. Old SONATA projects are not compatible with the new workflow and cannot be packaged correctly. Hence, they need to be adjusted as described here. The `tng-project` tool can do this translation [automatically](#automation).
 
 ## Project manifest (`project.yml`)
 
