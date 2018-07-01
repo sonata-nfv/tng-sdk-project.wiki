@@ -1,4 +1,4 @@
-This is just a first quick shot to document the changes needed to translate an (old) SONATA SDK service project into a new 5GTANGO SDK project.
+There are a number of small but important differences between old SONATA (v3.1) and new 5GTANGO (v4.0) projects. Old SONATA projects are not compatible with the new workflow and cannot be packaged correctly. Hence, they need to be adjusted as described here. The `tng-project` tool can do this translation [automatically](Automation).
 
 ## Project manifest (`project.yml`)
 
@@ -70,4 +70,13 @@ descriptor_schema: "https://raw.githubusercontent.com/sonata-nfv/tng-schema/mast
 
 ## Automation
 
-We (Stefan/Manuel from UPB) are planning to have an automated translation feature as part of the `tng-sdk-project` tool. We will work on this in the next weeks. See: https://github.com/sonata-nfv/tng-sdk-project/issues/24
+To translate an old project into a new one use the following command:
+
+```bash
+$ tng-project -p path/to/old/project --translate
+```
+
+This does the following:
+* Update VNFD and NSD descriptors (replacing `descriptor_version` with `descriptor_schema`)
+* Update add `files` section to `project.yml`
+* Update version number in `project.yml`
