@@ -3,7 +3,6 @@
 Welcome to the tng-sdk-project wiki. It provides further details about:
 
 * Descriptor generation
-  * [CLI](descriptorgen-cli)
   * [Architecture](descriptorgen-architecture)
 * Project management
   * [Example](https://github.com/sonata-nfv/tng-sdk-package/wiki/Example:-Creating-a-package)
