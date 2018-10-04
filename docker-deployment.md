@@ -31,6 +31,22 @@ $ docker-machine ip default
 curl http://192.168.99.100:5098/api/v1/pings
 ```
 
+**Add additional terminal inside container**
+
+With bash:
+
+```bash
+# prefix with winpty in Windows
+docker exec -it tng-sdk-project bash
+```
+
+With tests:
+
+```bash
+# prefix with winpty in Windows
+docker exec -it tng-sdk-project pytest --tavern-beta-new-traceback
+```
+
 **Stop container**
 
 ```bash
