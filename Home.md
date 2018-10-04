@@ -11,3 +11,4 @@ Welcome to the tng-sdk-project wiki. It provides further details about:
   * [Translating old projects](https://github.com/sonata-nfv/tng-sdk-project/wiki/Translating-SONATA-SDK-projects-to-5GTAGNO-SDK-projects)
 * Other
   * [Docker deployment](docker-deployment)
+  * [REST API Swagger specification](http://swagger.peuster.de/?url=https://raw.githubusercontent.com/sonata-nfv/tng-sdk-project/master/docs/rest_api.json)
