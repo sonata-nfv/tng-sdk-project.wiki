@@ -1,8 +1,8 @@
 # Docker deployment
 
-Cheat sheet with commands to build and run `tng-sdk-project` in service mode within a Docker container.
+Cheat sheet with commands to build and run `tng-sdk-project` in service mode within a Docker container. Especially with Docker toolbox on Windows.
 
-**Build and run docker**
+**Build and run container**
 
 ```bash
 ./pipeline/build/build.sh
@@ -18,7 +18,7 @@ Attach to running, detached container:
 docker attach tng-sdk-project
 ```
 
-**Get the container's IP**
+**Get the IP address**
 
 ```bash
 $ docker-machine ip default
